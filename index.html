@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Desde mi universo</title>
+
+<style>
+/* ===== FONDO UNIVERSO ===== */
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #1b0036, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Georgia', serif;
+    overflow: hidden;
+    color: #fff;
+}
+
+/* ===== ESTRELLAS ===== */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(1px 1px at 20% 30%, white, transparent),
+        radial-gradient(1px 1px at 70% 80%, white, transparent),
+        radial-gradient(1px 1px at 40% 60%, white, transparent),
+        radial-gradient(1px 1px at 90% 20%, white, transparent);
+    animation: estrellas 20s linear infinite;
+}
+
+@keyframes estrellas {
+    from { transform: translateY(0); }
+    to { transform: translateY(-200px); }
+}
+
+/* ===== CARTA ===== */
+.carta {
+    position: relative;
+    background: rgba(20, 0, 40, 0.85);
+    border: 1px solid rgba(255, 105, 180, 0.4);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,105,180,0.3);
+    animation: flotar 4s ease-in-out infinite;
+    z-index: 1;
+}
+
+/* ===== TEXTO ===== */
+h1 {
+    color: #ff8acb;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.firma {
+    margin-top: 30px;
+    font-style: italic;
+    color: #ffb3e6;
+}
+
+/* ===== TULIPÁN SIMBÓLICO ===== */
+.tulipan {
+    font-size: 40px;
+    margin: 20px 0;
+    animation: latido 10s infinite;
+}
+
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+    <h1>En un mundo donde 
+        existen 8.2 B de personas 🌌
+    </h1>
+
+    <p>
+        Mi mundo gira entorno a una sola persona,
+        desde los primeros instantes, conversaciones
+        y tu autenticidad, se genero un big-bang.
+        Existiendo para mi una sola persona que me roba
+        el corazon, mis pensamientos y las ganas de querer
+        que sea mi hogar. 
+    </p>
+
+    <div class="tulipan">🌷🌷🌷🌷🌷🌷🌷🌷</div>
+
+    <p>
+        Gracias por existir y ser quien eres.
+        Y ser el centro de mi universo, donde giran todos
+        mis anhelos e ilusiones de estar juntos.
+    </p>
+
+    <div class="firma">
+        — Con todo mi amor y mi ser.
+    </div>
+
+</p>
+    <iframe data-testid="embed-iframe" style="border-radius:12px" 
+    src="https://open.spotify.com/embed/track/4jUwHgSWRxudCVk9Tg7gQD?utm_source=generator" 
+    width="80%" height="300" frameBorder="0" allowfullscreen="" 
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+    loading="lazy"></iframe>
+</p>
+</div>
+
+</body>
+</html>
